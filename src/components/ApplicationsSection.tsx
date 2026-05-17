@@ -1,4 +1,3 @@
-import appGovernment from "@/assets/app-government.jpg";
 import appInfrastructure from "@/assets/app-infrastructure.jpg";
 import appAirborne from "@/assets/air_air_photo_1.jpg";
 import appDefense from "@/assets/defence_application_1.jpg";
@@ -6,7 +5,6 @@ import appDefense from "@/assets/defence_application_1.jpg";
 const applications = [
   { title: "Airborne UAV Systems", image: appAirborne },
   { title: "Critical Infrastructure", image: appInfrastructure },
-  { title: "Government Applications", image: appGovernment },
   { title: "Defense Applications", image: appDefense },
 ];
 
@@ -18,7 +16,7 @@ const ApplicationsSection = () => {
           Explore Radar Applications
         </h3>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {applications.map((app) => (
             <a
               key={app.title}
