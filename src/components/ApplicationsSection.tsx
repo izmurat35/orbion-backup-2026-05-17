@@ -1,7 +1,7 @@
-import appDefense from "@/assets/app-defense.jpg";
 import appGovernment from "@/assets/app-government.jpg";
 import appInfrastructure from "@/assets/app-infrastructure.jpg";
-import appAirborne from "@/assets/app-airborne.jpg";
+import appAirborne from "@/assets/air_air_photo_1.jpg";
+import appDefense from "@/assets/defence_application_1.jpg";
 
 const applications = [
   { title: "Airborne UAV Systems", image: appAirborne },
